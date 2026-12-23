@@ -439,7 +439,7 @@ _PRISM_C = THEME_PALETTES["prism"]["common"]
 _PRISM_STD = THEME_PALETTES["prism"]["presets"]["standard"]
 
 # Canonical Antigravity Appearance Custom Seeds (`~/.gemini/config/config.json` -> userSettings.customThemeSeeds*).
-# Prism uses Tianyi Blue (#66CCFF) as the signature primary accent across both Dark and Light modes.
+# Prism uses light blue (#66CCFF) as the signature primary accent across both Dark and Light modes.
 AGY_APPEARANCE_SEEDS = {
     "aurora": {
         "dark": {

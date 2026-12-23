@@ -862,7 +862,7 @@ def run_gui() -> None:
 
     tk.Checkbutton(
         inj_card,
-        text="自动同步推荐强调色到 AGY 外观设置（虹彩星猫为天依蓝 #66CCFF，自动备份可还原）",
+        text="自动同步推荐强调色到 AGY 外观设置（虹彩星猫为淡蓝 #66CCFF，自动备份可还原）",
         variable=sync_accent_var, bg=CARD, fg=ACCENT, selectcolor="#3E4B79",
         activebackground=CARD, activeforeground=FG, font=("Microsoft YaHei UI", 9, "bold"),
     ).pack(anchor="w", padx=14, pady=(0, 4))
@@ -1024,7 +1024,7 @@ def run_gui() -> None:
                 ("前景色", info["fg"]),
             ]
             if info.get("accent_primary"):
-                rows.append(("强调色 (天依蓝推荐 · 自动配置)", info["accent_primary"]))
+                rows.append(("强调色 (淡蓝推荐 · 自动配置)", info["accent_primary"]))
             rows.extend([
                 ("强调色 (樱尾备选)", info["accent_sakura"]),
                 ("强调色 (晴空备选)", info["accent_sky"]),

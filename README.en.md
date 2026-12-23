@@ -11,7 +11,7 @@ Full-Window Prism Catgirl & Nebula Gradient Theme (V31 Zero-Jank) + 91-Sprite Ca
 <br>
 [![Python](https://img.shields.io/badge/Python-%3E%3D%203.9%20(Zero%20Deps)-3776AB)](#requirements)
 [![Sprites](https://img.shields.io/badge/Sprites-91%20WebP%20%C2%B7%2010.5%20MiB-D874A4)](#project-structure)
-[![Accent](https://img.shields.io/badge/Accent-%2366CCFF-66CCFF)](#one-click-66ccff-sky-cyan-accent-configuration)
+[![Accent](https://img.shields.io/badge/Accent-%2366CCFF-66CCFF)](#one-click-66ccff-light-blue-accent-configuration)
 [![i18n Compat](https://img.shields.io/badge/i18n-Antigravity--Chinese--Localization-4CBB17)](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization)
 [![License](https://img.shields.io/badge/license-MIT-4CBB17)](LICENSE)
 
@@ -29,7 +29,7 @@ Full-Window Prism Catgirl & Nebula Gradient Theme (V31 Zero-Jank) + 91-Sprite Ca
 
 ![Prism Dark Showcase](docs/showcase/prism-dark.jpg)
 
-### One-Click `#66CCFF` Sky-Cyan Accent Configuration
+### One-Click `#66CCFF` Light Blue Accent Configuration
 
 When applying the **Prism** theme, the script automatically configures both the CSS `--primary` layer and Antigravity's native Appearance seeds (`~/.gemini/config/config.json`) to `#66CCFF` with matching light/dark base colors — backing up your original settings for lossless restoration:
 

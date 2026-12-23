@@ -11,7 +11,7 @@ Antigravity 全屏虹彩星猫渐变主题（V31 零卡顿极速版）与 Swarm 
 <br>
 [![Python](https://img.shields.io/badge/Python-%3E%3D%203.9%20(Zero%20Deps)-3776AB)](#环境要求)
 [![Sprites](https://img.shields.io/badge/Sprites-91%20WebP%20%C2%B7%2010.5%20MiB-D874A4)](#目录结构)
-[![Accent](https://img.shields.io/badge/Accent-%2366CCFF-66CCFF)](#一键自动配置的-66ccff-天依蓝强调色)
+[![Accent](https://img.shields.io/badge/Accent-%2366CCFF-66CCFF)](#一键自动配置的-66ccff-淡蓝强调色)
 [![i18n Compat](https://img.shields.io/badge/i18n-Antigravity--Chinese--Localization-4CBB17)](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization)
 [![License](https://img.shields.io/badge/license-MIT-4CBB17)](LICENSE)
 
@@ -29,9 +29,9 @@ Antigravity 全屏虹彩星猫渐变主题（V31 零卡顿极速版）与 Swarm 
 
 ![Prism Dark Showcase](docs/showcase/prism-dark.jpg)
 
-### 一键自动配置的 `#66CCFF` 天依蓝强调色
+### 一键自动配置的 `#66CCFF` 淡蓝强调色
 
-应用「虹彩星猫（Prism）」主题时，脚本会同时在 CSS 注入层与 `~/.gemini/config/config.json` 中一键配置推荐底色、前景色与 `#66CCFF` 天依蓝强调色（自动留存原配置备份，卸载时无损恢复）：
+应用「虹彩星猫（Prism）」主题时，脚本会同时在 CSS 注入层与 `~/.gemini/config/config.json` 中一键配置推荐底色、前景色与 `#66CCFF` 淡蓝强调色（自动留存原配置备份，卸载时无损恢复）：
 
 <p align="center">
   <img src="docs/showcase/accent-66ccff.jpg" alt="One-click #66CCFF Accent Configuration" width="680" />
@@ -42,7 +42,7 @@ Antigravity 全屏虹彩星猫渐变主题（V31 零卡顿极速版）与 Swarm 
 ## 核心特性
 
 1. **双招牌全屏主题 × 深浅自动联动**
-   - **虹彩星猫（`prism`，默认推荐）**：天蓝白缎 × 粉金虹尾，标配 `#66CCFF` 天依蓝强调色与六色虹彩描边输入框 / 用户气泡。
+   - **虹彩星猫（`prism`，默认推荐）**：天蓝白缎 × 粉金虹尾，标配 `#66CCFF` 淡蓝强调色与六色虹彩描边输入框 / 用户气泡。
    - **星云极光（`aurora`）**：深邃蓝粉紫星云暗夜 × 樱空晴雾浅色。
    - 支持 `subtle`（轻雾雅致）、`standard`（标准推荐）、`vivid`（浓郁饱满）三档氛围浓度，实时响应 Antigravity 深浅模式切换。
 2. **零卡顿 120 FPS × 全组件精修（实测至 Antigravity `2.43.0`）**
