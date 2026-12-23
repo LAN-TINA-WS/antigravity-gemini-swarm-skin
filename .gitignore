@@ -1,0 +1,32 @@
+# Python caches & temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+*.tmp
+.tmp_*/
+
+# Local backups, staging builds & generated plugin outputs (contain local proprietary Antigravity files)
+backup/
+staging/
+plugin-src/
+
+# Raw unoptimized source artwork (runtime uses pre-optimized 10.5 MB assets/sprites_ready/ + assets/logo.png)
+assets/final/
+assets/queen/
+assets/concepts/
+assets/gpt_base/
+assets/reference_sheet.jpg
+
+# Local development scratch / session helpers
+codex_session.json
+last_codex_message.txt
+prompt_turn*.txt
+run_codex_session.py
+resume_codex_session.py
+preview_local.html
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

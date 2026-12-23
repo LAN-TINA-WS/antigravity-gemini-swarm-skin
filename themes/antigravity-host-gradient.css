@@ -1,0 +1,1143 @@
+/* ==========================================================================
+ * Gemini Aurora (Nebula Dark & Pastel Sky Light) — V31 (AGY 2.43.0 Full Polish + #66CCFF Accent + Zero-Seam Mask + Zero-Jank)
+ * Theme: aurora | Mode: standard | Isolated fixed GPU backdrop · 0 :has() · 0 blur · 0 [class*=] · 120 FPS
+ * ========================================================================== */
+
+:root[data-gm-host-theme="dark"] {
+  --gm-base-bg: #131636;
+  --gm-canvas: radial-gradient(86% 80% at 4% 8%, rgba(58, 148, 255, 0.38), transparent 60%),radial-gradient(84% 76% at 96% 90%, rgba(238, 86, 200, 0.36), transparent 62%),radial-gradient(68% 64% at 50% 48%, rgba(136, 96, 252, 0.18), transparent 68%),linear-gradient(132deg, #0E1938 0%, #171636 48%, #2E1338 100%);
+  --gm-pane: rgba(10, 14, 34, 0.12);
+  --gm-popover: linear-gradient(135deg, rgba(18, 26, 58, 0.98), rgba(44, 18, 60, 0.98));
+  --gm-pop-shadow: 0 12px 38px rgba(8, 10, 32, 0.52);
+  --gm-dlg-side: linear-gradient(180deg, rgba(16, 24, 56, 0.72), rgba(38, 16, 54, 0.72));
+  --gm-grp-hdr: linear-gradient(135deg, rgba(96, 152, 255, 0.20), rgba(160, 114, 244, 0.15) 50%, rgba(222, 108, 212, 0.18));
+  --gm-card-soft: linear-gradient(135deg, rgba(24, 34, 72, 0.58), rgba(52, 24, 68, 0.54));
+  --gm-bubble-satin: linear-gradient(135deg, #1E2C5E 0%, #2C2258 52%, #3E1F52 100%);
+  --gm-comp-satin: linear-gradient(135deg, #151E42 0%, #1F1B44 52%, #2E1944 100%);
+  --gm-seg-track: rgba(16, 22, 52, 0.72);
+  --gm-row-act: linear-gradient(135deg, rgba(34, 40, 92, 0.96), rgba(78, 32, 96, 0.96));
+  --gm-row-act-fg: #eef3ff;
+  --gm-row-act-hv: linear-gradient(135deg, rgba(116, 184, 255, 0.28), rgba(236, 140, 226, 0.26));
+  --gm-pill: linear-gradient(135deg, rgba(64, 116, 224, 0.90), rgba(190, 82, 168, 0.88));
+  --gm-pill-hv: linear-gradient(135deg, rgba(82, 138, 246, 0.98), rgba(214, 96, 190, 0.96));
+  --gm-nav-on: linear-gradient(135deg, rgba(78, 144, 255, 0.30), rgba(224, 100, 200, 0.28));
+  --gm-bubble: linear-gradient(135deg, rgba(72, 132, 244, 0.36), rgba(212, 92, 190, 0.34));
+  --gm-comp: linear-gradient(135deg, rgba(16, 26, 58, 0.72), rgba(44, 20, 58, 0.72));
+  --gm-code: rgba(9, 13, 30, 0.54);
+  --gm-halo: rgba(166, 200, 255, 0.52);
+  --gm-hair: rgba(168, 198, 255, 0.11);
+  --gm-soft-hv: linear-gradient(135deg, rgba(92, 158, 255, 0.15), rgba(236, 114, 216, 0.14));
+  --gm-bar: linear-gradient(90deg, #74B8FF 0%, #B89AF8 50%, #EC8CE2 100%);
+  --gm-bar-v: linear-gradient(180deg, #74B8FF 0%, #B89AF8 50%, #EC8CE2 100%);
+  --gm-ring: 0 0 0 1px rgba(168, 202, 255, 0.54), 0 6px 26px rgba(114, 96, 236, 0.26);
+  --gm-pill-fg: #f8faff;
+  --gm-sel-bg: rgba(148, 146, 255, 0.36);
+  --gm-scroll: linear-gradient(180deg, rgba(116, 184, 255, 0.46), rgba(236, 140, 226, 0.46));
+  --gm-ctx-head-bg: rgba(116, 184, 255, 0.08);
+  --gm-ctx-track: rgba(116, 184, 255, 0.16);
+  --gm-ctx-sys: linear-gradient(90deg, #6EAFFF 0%, #9E92FF 100%);
+  --gm-ctx-conv: linear-gradient(90deg, #BE8AF8 0%, #EC8CE2 100%);
+  --gm-ctx-sys-dot: #74B8FF;
+  --gm-ctx-sys-glow: rgba(116, 184, 255, 0.24);
+  --gm-ctx-conv-dot: #EC8CE2;
+  --gm-ctx-conv-glow: rgba(236, 140, 226, 0.24);
+  --gm-ctx-free-bg: rgba(116, 184, 255, 0.14);
+  --gm-ctx-free-bd: rgba(168, 202, 255, 0.48);
+  --gm-ctx-ring: #88BAFF;
+  --gm-ctx-warn: #F6BF68;
+  --gm-quota-ok: #66DEC8;
+  --gm-quota-warn: #F6CD6E;
+  --gm-quota-crit: #FF7AA8;
+  --gm-ctx-g1: #74B8FF;
+  --gm-ctx-g2: #96A4FF;
+  --gm-ctx-g3: #B89AF8;
+  --gm-ctx-g4: #DF90EE;
+  --gm-ctx-g5: #F28CE0;
+
+  /* Keep --background opaque so text-background icons (voice/send) stay 100% crisp! */
+  --background: #141830 !important;
+  --card: rgba(16, 22, 48, 0.34) !important;
+  --popover: #1B2042 !important;
+  --secondary: rgba(96, 122, 212, 0.20) !important;
+  --muted: rgba(82, 102, 182, 0.16) !important;
+  --border: rgba(168, 198, 255, 0.11) !important;
+  --card-border: rgba(168, 198, 255, 0.11) !important;
+  --card-edge: rgba(168, 198, 255, 0.11) !important;
+  --foreground: #f2f5ff !important;
+  --primary: #85A8F8 !important;
+  --primary-foreground: #121630 !important;
+
+  /* Antigravity 2.35.0 Onyx / Inset-Sheet theme tokens */
+  --shell: transparent !important;
+  --shell-canvas: transparent !important;
+  --sidebar: transparent !important;
+  --sidebar-muted: rgba(82, 102, 182, 0.16) !important;
+  --sidebar-secondary: rgba(96, 122, 212, 0.20) !important;
+  --glass: #1B2042 !important;
+  --glass-border: rgba(166, 200, 255, 0.52) !important;
+  --glass-highlight: rgba(255, 255, 255, 0.16) !important;
+  --onyx-frame: transparent !important;
+  --onyx-well: rgba(82, 102, 182, 0.16) !important;
+  --onyx-raised: #1B2042 !important;
+  --onyx-selected: rgba(96, 122, 212, 0.20) !important;
+  --onyx-key: rgba(96, 122, 212, 0.20) !important;
+  --sash-line: rgba(166, 200, 255, 0.52) !important;
+  --sash-glow: rgba(168, 198, 255, 0.11) !important;
+  --home-glow: rgba(138, 124, 255, 0.20) !important;
+  --focus-ring-color: rgba(166, 200, 255, 0.52) !important;
+  --nux-focus-ring: rgba(166, 200, 255, 0.52) !important;
+}
+
+:root[data-gm-host-theme="light"] {
+  --gm-base-bg: #EAF0FF;
+  --gm-canvas: radial-gradient(86% 78% at 4% 8%, rgba(96, 172, 255, 0.38), transparent 60%),radial-gradient(82% 74% at 96% 90%, rgba(250, 130, 224, 0.38), transparent 62%),radial-gradient(66% 62% at 50% 48%, rgba(176, 144, 255, 0.18), transparent 68%),linear-gradient(132deg, #DCEBFF 0%, #EFE8FF 48%, #FFE0F6 100%);
+  --gm-pane: rgba(255, 255, 255, 0.28);
+  --gm-popover: linear-gradient(135deg, rgba(238, 245, 255, 0.98), rgba(255, 238, 252, 0.98));
+  --gm-pop-shadow: 0 12px 32px rgba(48, 72, 136, 0.16), 0 2px 8px rgba(48, 72, 136, 0.08);
+  --gm-dlg-side: linear-gradient(180deg, rgba(226, 238, 255, 0.80), rgba(255, 230, 248, 0.80));
+  --gm-grp-hdr: linear-gradient(135deg, rgba(84, 148, 255, 0.18), rgba(154, 124, 248, 0.15) 52%, rgba(232, 114, 218, 0.17));
+  --gm-card-soft: linear-gradient(135deg, rgba(244, 248, 255, 0.74), rgba(255, 242, 252, 0.74));
+  --gm-bubble-satin: linear-gradient(135deg, #EBF3FF 0%, #F4EEFF 52%, #FFEBF8 100%);
+  --gm-comp-satin: linear-gradient(135deg, #F6FAFF 0%, #FAF7FF 52%, #FFF6FC 100%);
+  --gm-seg-track: rgba(110, 146, 238, 0.16);
+  --gm-row-act: linear-gradient(135deg, rgba(228, 240, 255, 0.97), rgba(254, 230, 248, 0.97));
+  --gm-row-act-fg: #222848;
+  --gm-row-act-hv: linear-gradient(135deg, rgba(84, 148, 255, 0.22), rgba(232, 114, 218, 0.22));
+  --gm-pill: linear-gradient(135deg, rgba(80, 146, 255, 0.34), rgba(234, 114, 220, 0.34));
+  --gm-pill-hv: linear-gradient(135deg, rgba(80, 146, 255, 0.46), rgba(234, 114, 220, 0.46));
+  --gm-nav-on: linear-gradient(135deg, rgba(80, 146, 255, 0.24), rgba(234, 114, 220, 0.24));
+  --gm-bubble: linear-gradient(135deg, rgba(82, 148, 255, 0.20), rgba(232, 114, 218, 0.20));
+  --gm-comp: rgba(255, 255, 255, 0.76);
+  --gm-code: rgba(238, 245, 255, 0.68);
+  --gm-halo: rgba(110, 146, 238, 0.52);
+  --gm-hair: rgba(114, 146, 232, 0.16);
+  --gm-soft-hv: linear-gradient(135deg, rgba(84, 148, 255, 0.12), rgba(232, 114, 218, 0.12));
+  --gm-bar: linear-gradient(90deg, #4B80F0 0%, #8E72EA 50%, #CE5ED0 100%);
+  --gm-bar-v: linear-gradient(180deg, #4B80F0 0%, #8E72EA 50%, #CE5ED0 100%);
+  --gm-ring: 0 0 0 1px rgba(108, 146, 238, 0.52), 0 6px 22px rgba(154, 116, 232, 0.18);
+  --gm-pill-fg: #222848;
+  --gm-sel-bg: rgba(122, 142, 248, 0.24);
+  --gm-scroll: linear-gradient(180deg, rgba(75, 128, 240, 0.40), rgba(206, 94, 208, 0.40));
+  --gm-ctx-head-bg: rgba(84, 148, 255, 0.07);
+  --gm-ctx-track: rgba(110, 146, 238, 0.16);
+  --gm-ctx-sys: linear-gradient(90deg, #4B80F0 0%, #7C7CF2 100%);
+  --gm-ctx-conv: linear-gradient(90deg, #B56CE6 0%, #E068C8 100%);
+  --gm-ctx-sys-dot: #4B80F0;
+  --gm-ctx-sys-glow: rgba(75, 128, 240, 0.20);
+  --gm-ctx-conv-dot: #CE5ED0;
+  --gm-ctx-conv-glow: rgba(206, 94, 208, 0.20);
+  --gm-ctx-free-bg: rgba(124, 150, 232, 0.16);
+  --gm-ctx-free-bd: rgba(108, 146, 238, 0.48);
+  --gm-ctx-ring: #5282EC;
+  --gm-ctx-warn: #DC842C;
+  --gm-quota-ok: #3BA89C;
+  --gm-quota-warn: #DE9C2E;
+  --gm-quota-crit: #DF5886;
+  --gm-ctx-g1: #4B80F0;
+  --gm-ctx-g2: #6888F4;
+  --gm-ctx-g3: #8E72EA;
+  --gm-ctx-g4: #C864D8;
+  --gm-ctx-g5: #E668B8;
+
+  --background: #F1F4FF !important;
+  --card: rgba(255, 255, 255, 0.46) !important;
+  --popover: #F7F9FF !important;
+  --secondary: rgba(108, 144, 238, 0.13) !important;
+  --muted: rgba(124, 150, 232, 0.09) !important;
+  --border: rgba(114, 146, 232, 0.16) !important;
+  --card-border: rgba(114, 146, 232, 0.16) !important;
+  --card-edge: rgba(114, 146, 232, 0.16) !important;
+  --foreground: #232948 !important;
+  --primary: #4E74D9 !important;
+  --primary-foreground: #FFFFFF !important;
+
+  /* Antigravity 2.35.0 Onyx / Inset-Sheet theme tokens */
+  --shell: transparent !important;
+  --shell-canvas: transparent !important;
+  --sidebar: transparent !important;
+  --sidebar-muted: rgba(124, 150, 232, 0.09) !important;
+  --sidebar-secondary: rgba(108, 144, 238, 0.13) !important;
+  --glass: #F7F9FF !important;
+  --glass-border: rgba(110, 146, 238, 0.52) !important;
+  --glass-highlight: rgba(255, 255, 255, 0.55) !important;
+  --onyx-frame: transparent !important;
+  --onyx-well: rgba(124, 150, 232, 0.09) !important;
+  --onyx-raised: #F7F9FF !important;
+  --onyx-selected: rgba(108, 144, 238, 0.13) !important;
+  --onyx-key: rgba(108, 144, 238, 0.13) !important;
+  --sash-line: rgba(110, 146, 238, 0.52) !important;
+  --sash-glow: rgba(114, 146, 232, 0.16) !important;
+  --home-glow: rgba(128, 156, 255, 0.22) !important;
+  --focus-ring-color: rgba(110, 146, 238, 0.52) !important;
+  --nux-focus-ring: rgba(110, 146, 238, 0.52) !important;
+}
+
+/* Sync native 2.35.1 body[data-agy-theme] focus ring with Gemini halo */
+:root[data-gm-host-theme] body[data-agy-theme] {
+  --focus-ring-color: var(--gm-halo) !important;
+  --nux-focus-ring: var(--gm-halo) !important;
+}
+
+/* 1. Isolated static GPU compositor backdrop layer (NO gradient shaders re-evaluated on scroll/typing/spinners!) */
+:root[data-gm-host-theme] {
+  background: var(--gm-base-bg) !important;
+}
+:root[data-gm-host-theme]::before {
+  content: "" !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
+  background-color: var(--gm-base-bg) !important;
+  background-image: var(--gm-canvas) !important;
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+  transform: translateZ(0) !important;
+  will-change: transform !important;
+  contain: strict !important;
+}
+:root[data-gm-host-theme] body {
+  background: transparent !important;
+  background-image: none !important;
+}
+
+/* 2. Pure-CSS O(1) neutralization of Tailwind bg-background shells & fade masks (ZERO [class*=] universal scans!) */
+:root[data-gm-host-theme] .bg-background:not(button):not([role="tab"]):not([role="dialog"]):not([role="menu"]):not([role="listbox"]):not([role="tooltip"]) {
+  background-color: transparent !important;
+}
+:root[data-gm-host-theme] [data-testid="conversation-list-sidebar"] {
+  background-color: transparent !important;
+}
+:root[data-gm-host-theme] .from-card,
+:root[data-gm-host-theme] [data-main-content-body] .bg-gradient-to-t,
+:root[data-gm-host-theme] [data-main-content-body] .bg-linear-to-t,
+:root[data-gm-host-theme] [data-gm-role="chat-pane"] .bg-gradient-to-t,
+:root[data-gm-host-theme] [data-gm-role="chat-pane"] .bg-linear-to-t,
+:root[data-gm-host-theme] [data-gm-role="chat-pane"] .pointer-events-none.bottom-0,
+:root[data-gm-host-theme] [data-gm-role="topbar"] .bg-gradient-to-l,
+:root[data-gm-host-theme] [data-gm-role="topbar"] .bg-gradient-to-r,
+:root[data-gm-host-theme] [data-gm-role="topbar"] .bg-gradient-to-t,
+:root[data-gm-host-theme] [data-gm-role="topbar"] .bg-gradient-to-b,
+:root[data-gm-host-theme] [data-gm-role="topbar"] .bg-linear-to-l,
+:root[data-gm-host-theme] [data-gm-role="topbar"] .bg-linear-to-r,
+:root[data-gm-host-theme] [data-gm-role="topbar"] .bg-linear-to-t,
+:root[data-gm-host-theme] [data-gm-role="topbar"] .bg-linear-to-b {
+  --tw-gradient-from: transparent !important;
+  --tw-gradient-via: transparent !important;
+  --tw-gradient-to: transparent !important;
+  background: transparent !important;
+  background-image: none !important;
+}
+
+/* 3. Seamless 3-column + double-topbar architecture — ZERO opaque walls, ZERO black strips, ZERO double borders! */
+html:root[data-gm-host-theme][data-gm-host-theme] #root,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="clear-bg"],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="topbar"],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="right-pane"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="clear-bg"]::before,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="clear-bg"]::after,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"]::before,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"]::after {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+/* Clear structural sidebar shells without erasing conversation row active backgrounds before detection */
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] > div:not([data-gm-role="new-chat-btn"]):not([data-gm-role="active-nav"]):not([data-gm-role="group-hdr"]),
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] aside,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] nav,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] header,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] footer,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] section,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] ul {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+:root[data-gm-host-theme] [data-panel-resize-handle-id],
+:root[data-gm-host-theme] [data-resize-handle] {
+  background: transparent !important;
+  border-color: transparent !important;
+}
+:root[data-gm-host-theme] [data-panel-resize-handle-id]:hover,
+:root[data-gm-host-theme] [data-resize-handle]:hover {
+  background: var(--gm-halo) !important;
+}
+
+/* Ultra-sheer crystal sheet ONLY for the center chat pane & 2.35.1 inset-sheet bodies (ZERO double-border, browser-hole safe!) */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-shell,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-inset-shell,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sheet,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sheet[data-sheet-inset],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sheet[data-sheet-inset] [data-main-content-header],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-inset-shell [data-side-panel-strip],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="computer-live-pane"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="computer-live-window-strip"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-autoscroll-overlay-host] ~ div.absolute.bottom-0.z-10.pointer-events-none,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="autoscroll-top-fade"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="right-cluster-fade"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-main-content-header] div.absolute.inset-y-0.right-full.pointer-events-none {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+/* Zero-seam true-alpha mask-image bottom fade (mirrors official hasChatWallpaper 48px bottom + dynamic 28px top fade!) */
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="autoscroll-viewport"] {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0px, #000 calc(100% - 48px), transparent 100%) !important;
+  mask-image: linear-gradient(to bottom, #000 0px, #000 calc(100% - 48px), transparent 100%) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="autoscroll-viewport"][style*="mask-image"] {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0px, #000 28px, #000 calc(100% - 48px), transparent 100%) !important;
+  mask-image: linear-gradient(to bottom, transparent 0px, #000 28px, #000 calc(100% - 48px), transparent 100%) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="chat-pane"]:not([data-main-content-body]):not([data-has-browser-hole="true"]) {
+  background: var(--gm-pane) !important;
+  background-image: none !important;
+  border: 1px solid var(--gm-hair) !important;
+  box-shadow: none !important;
+  contain: style !important;
+}
+/* Native 2.35.1 inset-sheet panes: let native ::after draw the single crisp hairline so docked & split seams stay pixel-perfect! */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sheet[data-sheet-inset] [data-main-content-body]:not([data-has-browser-hole="true"]),
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-inset-shell [data-side-panel-body]:not([data-has-browser-hole="true"]) {
+  background: var(--gm-pane) !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  contain: style !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sheet[data-sheet-inset] [data-main-content-body]::after,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-inset-shell [data-side-panel-body]::after {
+  box-shadow: inset 0 0 0 1px var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-split-panes] .agy-sheet[data-sheet-inset] [data-main-content-body] {
+  background: transparent !important;
+  border: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-split-panes] .agy-sheet[data-sheet-inset] [data-tiling-pane]:not([data-has-browser-hole="true"]) {
+  background-color: transparent !important;
+  background-image: linear-gradient(transparent var(--split-card-top, 40px), var(--gm-pane) var(--split-card-top, 40px)) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-split-panes] .agy-sheet[data-sheet-inset] [data-tiling-pane]::after {
+  box-shadow: inset 0 0 0 1px var(--gm-hair) !important;
+}
+/* Browser-hole mode: keep non-hole sibling panes translucent while keeping true browser holes 100% transparent! */
+html:root[data-gm-host-theme][data-gm-host-theme] body[data-has-browser-hole="true"] [data-pane-id]:not([data-has-browser-hole="true"]) {
+  background-color: var(--gm-pane) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body[data-has-browser-hole="true"] .browser-hole-opaque:not([data-has-browser-hole="true"]):not([data-main-content-body]):not([data-side-panel-body]) {
+  background-color: transparent !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-has-browser-hole="true"],
+html:root[data-gm-host-theme][data-gm-host-theme] body .browser-hole-ancestor[data-has-browser-hole="true"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+/* 2.35.1 Collapsed Sidebar Peek Drawer -> crisp 98% opaque satin panel so hovered sidebar NEVER bleeds over chat text! */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-inset-shell [data-peek-surface="open"] > * {
+  background: var(--gm-popover) !important;
+  border-right: 1px solid var(--gm-halo) !important;
+  box-shadow: var(--gm-pop-shadow) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="bottom-terminal-panel"] {
+  background: var(--gm-pane) !important;
+  border-top: 1px solid var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="tiling-splitter"]:hover::after,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="tiling-splitter"][data-dragging]::after,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sheet[data-sheet-inset] > [data-split-root] > [data-split-sash] [data-sash-handle]:hover::before,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sheet[data-sheet-inset] > [data-split-root] > [data-split-sash] [data-sash-handle][data-dragging]::before {
+  background: var(--gm-bar-v) !important;
+  box-shadow: 0 0 8px var(--gm-halo) !important;
+}
+
+/* 4. Floating popovers, FastPick, Toasts, Selection Pill, Voice Dock, Side Question, Hover Cards & Settings modal — 98% crisp opaque satin, ZERO blur! */
+html:root[data-gm-host-theme][data-gm-host-theme] [data-radix-popper-content-wrapper],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-floating-ui-portal] {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] [role="dialog"],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-mention-menu],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-chat-mention-menu],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-popover-popup],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-select-popup],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-overlay,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-dialog,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-fastpick,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-fastpick.surface-glass,
+html:root[data-gm-host-theme][data-gm-host-theme] body .quick-input-widget.surface-glass,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-toast,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-selection-pill,
+html:root[data-gm-host-theme][data-gm-host-theme] body .compact-tooltip,
+html:root[data-gm-host-theme][data-gm-host-theme] body .surface-glass,
+html:root[data-gm-host-theme][data-gm-host-theme] body .surface-opaque:not(button),
+html:root[data-gm-host-theme][data-gm-host-theme] body .animate-overview-panel:not(.bg-transparent):not([data-cards-overlay="true"]),
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="overview-panel-overview-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body .animate-overview-panel.bg-transparent section.bg-card,
+html:root[data-gm-host-theme][data-gm-host-theme] body .animate-overview-panel[data-cards-overlay="true"] section.bg-card,
+html:root[data-gm-host-theme][data-gm-host-theme] body .aux-drawer-popup:not([data-has-browser-hole="true"]),
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="bottom-sheet"]:not([data-has-browser-hole="true"]),
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="browser-autocomplete-dropdown"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="lsp-peek-references-panel"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-menu-popup"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-menu-submenu-popup"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="side-question-panel"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="voice-dock"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="voice-dock-composer"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="voice-speed-panel"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="voice-picker"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="live-docked"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="webview-download-drawer"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="webview-prompt-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="url-security-popover"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="dictation-languages-popover"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="scrollbar-markers-popover"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="lsp-symbol-hover-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="sidebar-agent-hover-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="coordinator-hover-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="ask-question-option-hover-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] [role="listbox"].bg-card,
+html:root[data-gm-host-theme][data-gm-host-theme] [role="menu"].bg-card,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="float-card"] {
+  background: var(--gm-popover) !important;
+  border: 1px solid var(--gm-halo) !important;
+  box-shadow: var(--gm-pop-shadow) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="live-docked"] {
+  border-bottom: none !important;
+}
+/* 2.36.0 Cards-Overlay Overview host stays transparent so individual overview cards float cleanly without an outer box! */
+html:root[data-gm-host-theme][data-gm-host-theme] body .animate-overview-panel.bg-transparent,
+html:root[data-gm-host-theme][data-gm-host-theme] body .animate-overview-panel[data-cards-overlay="true"] {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+/* 2.35.1 AskQuestion & Takeover Cards -> dual-layer iridescent satin rim matching Composer & User Bubbles! */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-takeover-frame {
+  background: transparent !important;
+  background-color: transparent !important;
+  padding: 0 !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-takeover-card {
+  background: var(--gm-popover) padding-box, var(--gm-bar) border-box !important;
+  border: 1.5px solid transparent !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), var(--gm-pop-shadow) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="inline-permission-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="computer-permissions-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="computer-browser-use-prompt"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="holiday-hat-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="input-box-notification-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-testid="comment-box"].bg-card,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-testid="media-modal-zoom-controls"],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-testid="media-zoom-controls"] {
+  background: var(--gm-popover) !important;
+  border: 1px solid var(--gm-halo) !important;
+  box-shadow: var(--gm-pop-shadow) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="holiday-hat-card"] {
+  border-bottom: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="media-modal-side-panel"] {
+  background: var(--gm-popover) !important;
+  border-color: var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body button.surface-opaque {
+  background: var(--gm-card-soft) !important;
+  border: 1px solid var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body button.surface-opaque:hover {
+  background: var(--gm-nav-on) !important;
+  border-color: var(--gm-halo) !important;
+}
+/* Crisp keyboard-active & hover row inside "/", "@" mention menus, 2.36.0 chat-mention-menu & FastPick command palette */
+html:root[data-gm-host-theme][data-gm-host-theme] [data-mention-menu] [role="option"][aria-selected="true"],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-mention-menu] [role="option"][aria-selected="true"] > div,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-chat-mention-menu] [role="option"][aria-selected="true"],
+html:root[data-gm-host-theme][data-gm-host-theme] [data-chat-mention-menu] [role="option"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-fastpick [aria-selected="true"],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-fastpick [data-highlighted],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-overlay .agy-overlay-item:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-overlay .agy-overlay-item[data-highlighted],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-overlay .agy-overlay-item[aria-selected="true"] {
+  background: var(--gm-nav-on) !important;
+  border-radius: 10px !important;
+}
+/* Floating Scroll-to-Bottom pearl button & 2.36.0 unread badge */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-scroll-bottom {
+  background: var(--gm-popover) !important;
+  border: 1px solid var(--gm-halo) !important;
+  box-shadow: var(--gm-pop-shadow) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-scroll-bottom:hover {
+  background: var(--gm-pill) !important;
+  color: var(--gm-pill-fg) !important;
+  box-shadow: var(--gm-ring) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="scroll-to-bottom-unread-badge"] {
+  background: var(--gm-pill) !important;
+  color: var(--gm-pill-fg) !important;
+  border: 1px solid var(--gm-halo) !important;
+}
+
+/* Settings modal left sidebar -> 0ms pure-CSS silky frosted aurora glass (both native [data-testid="settings-sidebar"] & legacy role!) */
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="dialog-sidebar"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="settings-sidebar"] {
+  background: var(--gm-dlg-side) !important;
+  background-color: transparent !important;
+  border-right: 1px solid var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="dialog-sidebar"] > div,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="dialog-sidebar"] aside,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="dialog-sidebar"] nav,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="dialog-sidebar"] footer,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="dialog-sidebar"] section,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="settings-sidebar"] > div {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="dialog-sidebar"] button:not([data-gm-role="active-nav"]):hover,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="dialog-sidebar"] a:not([data-gm-role="active-nav"]):hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="settings-sidebar"] button:not(.bg-sidebar-secondary):hover {
+  background: var(--gm-soft-hv) !important;
+}
+
+/* Settings compact segmented toggle pills ONLY ("默认/详细", "主题", "对比度", "排队消息", "发送消息") */
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="seg-track"] {
+  background: var(--gm-seg-track) !important;
+  border: 1px solid var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="seg-active"] {
+  background: var(--gm-pill) !important;
+  color: var(--gm-pill-fg) !important;
+  border: 1px solid var(--gm-halo) !important;
+  box-shadow: 0 2px 10px rgba(104, 132, 248, 0.30) !important;
+}
+
+/* Settings large multi-line selected cards ("软件工程" / "知识工作") -> refined translucent aurora glass, NOT loud solid neon! */
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="card-active"] {
+  background: var(--gm-nav-on) !important;
+  border: 1px solid var(--gm-halo) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 4px 18px rgba(104, 128, 248, 0.18) !important;
+}
+
+/* Seamless borderless plugin iframe (Swarm panel blends right into the aurora canvas!) */
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="right-pane"] iframe {
+  border: none !important;
+  outline: none !important;
+}
+
+/* Sidebar sticky headers ("置顶对话", "对话") & native-seamless hover actions — ZERO boxed pill, ZERO gray ::before slab, ZERO :has()! */
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] .sticky,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="active-nav"] > div,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="active-nav"] > div > div,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-row] > div:not([data-gm-role="active-nav"]):not([data-gm-role="new-chat-btn"]):not([data-gm-role="group-hdr"]),
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-row] > div > div:not([data-gm-role="active-nav"]):not([data-gm-role="new-chat-btn"]):not([data-gm-role="group-hdr"]),
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] .group > div:not([data-gm-role="active-nav"]):not([data-gm-role="new-chat-btn"]):not([data-gm-role="group-hdr"]),
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] .group > div > div:not([data-gm-role="active-nav"]):not([data-gm-role="new-chat-btn"]):not([data-gm-role="group-hdr"]),
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] .bg-gradient-to-l,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] .bg-linear-to-l,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] .from-muted,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] .from-secondary,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] .from-sidebar,
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="sidebar"] .from-accent {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+/* Neutralize native .agy-row-actions & .agy-row-shortcut-badge opaque gray ::before mask so buttons float seamlessly on live gradient! */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-row .agy-row-actions,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="conversation-row-history"] .agy-row-actions,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-row .agy-row-shortcut-badge {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-row .agy-row-actions::before,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="conversation-row-history"] .agy-row-actions::before,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-row .agy-row-shortcut-badge::before {
+  content: none !important;
+  display: none !important;
+  background: transparent !important;
+  background-image: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-status-overflow {
+  background: var(--gm-grp-hdr) !important;
+  box-shadow: none !important;
+}
+/* Original-style silky 22px right-edge gradient title dissolve right before the first action icon (skipped on 2.38.0 [data-flow-actions="true"] rows!) */
+html:root[data-gm-host-theme][data-gm-host-theme] body :is(.agy-sidebar-row, [data-testid="conversation-row-history"]):not([data-gm-flow-actions="1"]):is(:hover, :focus-within, [data-gm-menu-open="1"]) > div:first-of-type > div > span.truncate {
+  -webkit-mask-image: linear-gradient(to right, #000 0px, #000 var(--gm-fade-s, calc(100% - 68px)), transparent var(--gm-fade-e, calc(100% - 46px))) !important;
+  mask-image: linear-gradient(to right, #000 0px, #000 var(--gm-fade-s, calc(100% - 68px)), transparent var(--gm-fade-e, calc(100% - 46px))) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] [data-sidebar-modifier-held="true"] .agy-sidebar-row > div:first-of-type > div > span.truncate {
+  -webkit-mask-image: linear-gradient(to right, #000 0px, #000 calc(100% - 56px), transparent calc(100% - 34px)) !important;
+  mask-image: linear-gradient(to right, #000 0px, #000 calc(100% - 56px), transparent calc(100% - 34px)) !important;
+}
+/* Native full-breathing 24x24px icon buttons with silky theme-gradient hover glow */
+html:root[data-gm-host-theme][data-gm-host-theme] body :is(.agy-sidebar-row, [data-testid="conversation-row-history"]) .agy-row-actions button {
+  color: var(--gm-row-act-fg) !important;
+  opacity: 0.82 !important;
+  border-radius: 6px !important;
+  background: transparent !important;
+  transition: background-color 120ms ease, opacity 120ms ease !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body :is(.agy-sidebar-row, [data-testid="conversation-row-history"]) .agy-row-actions button:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body :is(.agy-sidebar-row, [data-testid="conversation-row-history"]) .agy-row-actions button[data-state="open"],
+html:root[data-gm-host-theme][data-gm-host-theme] body :is(.agy-sidebar-row, [data-testid="conversation-row-history"]) .agy-row-actions button[aria-expanded="true"] {
+  background: var(--gm-row-act-hv) !important;
+  opacity: 1 !important;
+}
+/* Seamless full-row gradient hover highlight on unselected rows (zero flicker on icon hover, zero double-paint on overlay <a>) */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-row > a,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-row > a:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="conversation-row-history"] > a,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="conversation-row-history"] > a:hover {
+  background: transparent !important;
+  background-image: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-row:not([data-selected="true"]):not([data-gm-role="active-nav"]):is(:hover, [data-gm-menu-open="1"]),
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="conversation-row-history"]:not([data-selected="true"]):is(:hover, [data-gm-menu-open="1"]) {
+  background: var(--gm-soft-hv) !important;
+}
+
+/* Iridescent translucent crystal group headers ("本机"/"Local" & project cards "CODE"/"云端02"/"Daily") — ZERO native flat-gray bar! */
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-sidebar-section-drop-id],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-sidebar-section-drop-id].bg-sidebar,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-sidebar-section-drop-id] > div:not([data-testid="project-header"]):not([data-gm-role="group-hdr"]) {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="group-hdr"],
+html:root[data-gm-host-theme][data-gm-host-theme] body button[data-project-card="true"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="project-header"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-sidebar-section-drop-id] > div.bg-sidebar {
+  background: var(--gm-grp-hdr) !important;
+  background-color: transparent !important;
+  border-radius: 8px !important;
+  border: 1px solid var(--gm-hair) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.30) !important;
+  transition: background 150ms ease, border-color 150ms ease, box-shadow 150ms ease !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body button[data-project-card="true"] > div,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="project-header"] > div {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="group-hdr"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body button[data-project-card="true"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="project-header"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-sidebar-section-drop-id] > div.bg-sidebar:hover {
+  background: var(--gm-nav-on) !important;
+  border-color: var(--gm-halo) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38), 0 2px 10px -4px rgba(92, 146, 232, 0.24) !important;
+}
+
+/* 5. Hero "+ 新建对话" misty pill & 2.35.0 .agy-sidebar-raised / [data-testid="new-conversation-button"] — 0ms pure CSS */
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="new-chat-btn"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="new-conversation-button"],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-raised {
+  background: var(--gm-pill) !important;
+  border: 1px solid var(--gm-halo) !important;
+  color: var(--gm-pill-fg) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 4px 16px rgba(24, 34, 82, 0.22) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="new-chat-btn"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="new-conversation-button"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-raised:hover {
+  background: var(--gm-pill-hv) !important;
+  box-shadow: var(--gm-ring) !important;
+}
+
+/* 6. Active sidebar conversation & Settings active tab — soft crystal gradient glow + 3px vertical aurora/rainbow accent (0ms pure CSS!) */
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="active-nav"],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-row[data-selected="true"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="settings-sidebar"] button.bg-sidebar-secondary {
+  position: relative !important;
+  background: var(--gm-nav-on) !important;
+  border: 1px solid var(--gm-halo) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] [data-gm-role="active-nav"]::before,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-row[data-selected="true"]::before,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="settings-sidebar"] button.bg-sidebar-secondary::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 3px !important;
+  top: 20% !important;
+  bottom: 20% !important;
+  width: 3px !important;
+  border-radius: 999px !important;
+  background: var(--gm-bar-v) !important;
+  pointer-events: none !important;
+}
+/* 2.38.0 rounded-full pill rail: inset accent bar so semicircular cap never clips it */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-sidebar-row[data-selected="true"][data-pill-rail="true"]::before {
+  left: 7px !important;
+  top: 26% !important;
+  bottom: 26% !important;
+}
+
+:root[data-gm-host-theme] [data-gm-role="sidebar"] button:not([data-gm-role="new-chat-btn"]):not([data-gm-role="active-nav"]):not([data-gm-role="group-hdr"]):not([data-project-card="true"]):not([data-testid="project-header"]):hover,
+:root[data-gm-host-theme] [data-gm-role="sidebar"] a:not([data-gm-role="active-nav"]):hover,
+:root[data-gm-host-theme] [data-gm-role="right-pane"] button:hover,
+:root[data-gm-host-theme] [data-gm-role="right-pane"] a:hover,
+:root[data-gm-host-theme] [role="menuitem"]:hover,
+:root[data-gm-host-theme] [role="option"]:hover {
+  background: var(--gm-soft-hv) !important;
+}
+
+/* 7. 2.35.0 Dual-Layer Iridescent Composer, Omnibox, Search Box & Native Send Gem Button (ZERO blur -> 120 FPS!) */
+html:root[data-gm-host-theme][data-gm-host-theme] body .surface-composer {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .surface-composer > .surface-composer-card {
+  background: var(--gm-comp-satin) padding-box, var(--gm-bar) border-box !important;
+  border: 1.5px solid transparent !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 8px 26px rgba(18, 28, 72, 0.16) !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .surface-composer:focus-within > .surface-composer-card {
+  box-shadow: var(--gm-ring) !important;
+}
+/* 2.36.0 Floating Aux-Pane Composer Pill & Expanded Mode (floating satin elevation + crisp status shelf backing) */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-floating-composer-pill.surface-composer:not([data-has-status="true"]) > .surface-composer-card,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-floating-composer-expanded .surface-composer > .surface-composer-card {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), var(--gm-pop-shadow) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-floating-composer-pill.surface-composer[data-has-status="true"] {
+  background: var(--gm-popover) padding-box, var(--gm-bar) border-box !important;
+  border: 1.5px solid transparent !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), var(--gm-pop-shadow) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-floating-composer-pill.surface-composer[data-has-status="true"] > .surface-composer-card {
+  background: var(--gm-comp-satin) !important;
+  border: 1px solid var(--gm-hair) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-floating-composer-pill.surface-composer[data-has-status="true"]:focus-within {
+  box-shadow: var(--gm-ring) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-floating-composer-expanded .agy-floating-composer-shelf-wrap[data-open="true"] {
+  margin-bottom: 6px !important;
+  border-radius: 12px !important;
+  background: var(--gm-popover) !important;
+  border: 1px solid var(--gm-halo) !important;
+  box-shadow: var(--gm-pop-shadow) !important;
+}
+:root[data-gm-host-theme] [data-gm-role="composer-box"]:not(.surface-composer):not(.surface-composer-card),
+:root[data-gm-host-theme] [data-gm-role="search-box"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="browser-omnibox-pill"] {
+  background: var(--gm-comp) !important;
+  border: 1px solid var(--gm-halo) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 8px 28px rgba(8, 12, 34, 0.18) !important;
+}
+:root[data-gm-host-theme] [data-gm-role="composer-box"]:not(.surface-composer):focus-within,
+:root[data-gm-host-theme] [data-gm-role="search-box"]:focus-within,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="browser-omnibox-pill"]:focus-within,
+:root[data-gm-host-theme] [data-gm-role="right-pane"] input:focus {
+  box-shadow: var(--gm-ring) !important;
+}
+
+:root[data-gm-host-theme] [data-gm-role="send-btn"],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-split-send,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-send-button:not(:disabled):not([data-testid="input-cancel-button"]) {
+  background: var(--gm-pill) !important;
+  border: 1px solid var(--gm-halo) !important;
+  color: var(--gm-pill-fg) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32), inset 0 -1.5px 0 rgba(0, 0, 0, 0.14), 0 3px 12px rgba(104, 132, 248, 0.34) !important;
+}
+:root[data-gm-host-theme] [data-gm-role="send-btn"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-split-send:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-send-button:not(:disabled):not([data-testid="input-cancel-button"]):hover {
+  background: var(--gm-pill-hv) !important;
+  box-shadow: var(--gm-ring) !important;
+}
+:root[data-gm-host-theme] [data-gm-role="send-btn"] svg,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-split-send svg,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-send-button:not(:disabled):not([data-testid="input-cancel-button"]) svg {
+  color: var(--gm-pill-fg) !important;
+}
+/* 2.43.0 split send capsule: inner .agy-send-button stays transparent so the outer .agy-split-send renders one seamless gem pill */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-split-send > .agy-send-button,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-split-send > .agy-send-button:hover {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-stop-and-send-button:not(:disabled) {
+  background: var(--gm-nav-on) !important;
+  border: 1px solid var(--gm-halo) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-stop-and-send-button:not(:disabled):hover {
+  background: var(--gm-pill) !important;
+  color: var(--gm-pill-fg) !important;
+  box-shadow: var(--gm-ring) !important;
+}
+
+:root[data-gm-host-theme] button[data-variant="primary"],
+:root[data-gm-host-theme] button[type="submit"]:not(:disabled) {
+  background: var(--gm-pill) !important;
+  border: 1px solid var(--gm-halo) !important;
+  color: var(--gm-pill-fg) !important;
+}
+
+/* 8. 2.35.0 Iridescent User Bubbles, Crystal Feature Cards, Aux Tabs, Toggle Groups, Switches & Custom Window Controls */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-user-bubble-frame {
+  background: transparent !important;
+  padding: 0 !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-user-bubble {
+  background: var(--gm-bubble-satin) padding-box, var(--gm-bar) border-box !important;
+  border: 1.25px solid transparent !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 4px 16px rgba(36, 52, 118, 0.12) !important;
+}
+/* 2.42.0 suppresses native ::before 1px gray bubble ring on tinted user bubbles so iridescent border-box stays crisp */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-user-bubble.agy-user-bubble-tinted::before {
+  content: none !important;
+  display: none !important;
+}
+:root[data-gm-host-theme] [data-gm-role="user-bubble"]:not(.agy-user-bubble),
+:root[data-gm-host-theme] .user-message {
+  background: var(--gm-bubble) !important;
+  border: 1px solid var(--gm-halo) !important;
+}
+/* Crystal feature cards: artifacts, changed files, queued messages, running tasks, step plan, coordinator workers, feeds, credentials & tips */
+html:root[data-gm-host-theme][data-gm-host-theme] body .artifact-card,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="artifact-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="bubble-artifact-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="changed-files-card-header"],
+html:root[data-gm-host-theme][data-gm-host-theme] body .files-changed-header,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="queued-messages-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="running-items-panel"] > div > div,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="step-plan-chip"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="coordinator-worker-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="customization-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="plugin-suggestion-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="feed-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="feed-details"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="chat-credential-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="chat-automation-card"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="teammate-message-bubble"]:not(.agy-teammate-bubble),
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="archived-chat-banner"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="computer-stop-all-notice"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="read-only-conversation-notice"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="customizations-offline-state"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="file-viewer-reconnecting-banner"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="auto-locale-butter-bar"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="inline-audio-player"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="inline-video-player"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="running-action-bar"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="select-plan-card"]:not(.ring-1),
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-card,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-tip-card,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-spotlight-card,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-callout:not([role="alert"]) {
+  background: var(--gm-card-soft) !important;
+  border: 1px solid var(--gm-hair) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14) !important;
+  transition: border-color 120ms ease !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .artifact-card:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="changed-files-card-header"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="coordinator-worker-card"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="customization-card"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="plugin-suggestion-card"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="feed-card"]:not([data-selected="true"]):hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="chat-credential-card"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="chat-automation-card"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="select-plan-card"]:not(.ring-1):hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-spotlight-card:hover {
+  background: var(--gm-grp-hdr) !important;
+  border-color: var(--gm-halo) !important;
+}
+/* 2.36.0 Feeds active card, Feeds reply input, Session reference cards (preserving left semantic accent bar) & Remote session search */
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="feed-card"][data-selected="true"] {
+  background: var(--gm-nav-on) !important;
+  border-color: var(--gm-halo) !important;
+  box-shadow: var(--gm-ring) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="feed-reply"] > div.focus-within-ring {
+  background: var(--gm-comp) !important;
+  border-color: var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="feed-reply"] > div.focus-within-ring:focus-within {
+  border-color: var(--gm-halo) !important;
+  box-shadow: var(--gm-ring) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="session-ref-card"] {
+  background: var(--gm-card-soft) !important;
+  border-top-color: var(--gm-hair) !important;
+  border-right-color: var(--gm-hair) !important;
+  border-bottom-color: var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="session-ref-card"]:hover {
+  background: var(--gm-grp-hdr) !important;
+  border-top-color: var(--gm-halo) !important;
+  border-right-color: var(--gm-halo) !important;
+  border-bottom-color: var(--gm-halo) !important;
+}
+/* 2.38.0 Computer Use confirmation card (preserve !border-warning/60 semantic warning border) */
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="computer-confirmation-card"] {
+  background: var(--gm-popover) !important;
+  box-shadow: var(--gm-pop-shadow) !important;
+}
+/* 2.39.0 Computer Use live window tabs, deleted-parent fork banner, select-plan active card & new team agents pill */
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="computer-live-window-strip"] {
+  border-bottom-color: var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="computer-live-window-tab"]:not([data-selected="true"]):hover {
+  background: var(--gm-soft-hv) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="computer-live-window-tab"][data-selected="true"] {
+  background: var(--gm-nav-on) !important;
+  border: 1px solid var(--gm-halo) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="fork-banner-deleted-parent"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="preview-slow-guard-banner"] {
+  background: var(--gm-card-soft) !important;
+  border-bottom-color: var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="running-subagent-group"] > div:first-child {
+  background: var(--gm-grp-hdr) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="read-only-conversation-notice"] {
+  border-radius: 12px !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="select-plan-card"].ring-1 {
+  background: var(--gm-nav-on) !important;
+  border-color: var(--gm-halo) !important;
+  box-shadow: var(--gm-ring) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="new-team-agents-pill"] {
+  background: var(--gm-nav-on) !important;
+  border-color: var(--gm-halo) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="new-team-agents-pill"]:hover {
+  background: var(--gm-pill) !important;
+  color: var(--gm-pill-fg) !important;
+}
+/* 2.38.0 Context Window & Model Quota Indicator + Popover (0ms pure CSS · zero :has() · clean native outer button + persistent SVG rainbow inner arc) */
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-indicator"] svg circle:first-child {
+  stroke: var(--gm-ctx-free-bd) !important;
+  opacity: 0.42 !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-indicator"] svg circle:last-child {
+  stroke: url(#gm-ctx-arc-grad) !important;
+  stroke-width: 2.35 !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-panel"] {
+  position: relative !important;
+  overflow: hidden !important;
+  border-radius: calc(var(--nux-radius-md, 12px) - 1px) calc(var(--nux-radius-md, 12px) - 1px) 0 0 !important;
+  background: linear-gradient(180deg, var(--gm-ctx-head-bg) 0%, transparent 100%) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-panel"]::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 2.5px !important;
+  background: var(--gm-bar) !important;
+  pointer-events: none !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-panel"] > div:nth-child(2) > span:first-child {
+  font-weight: 600 !important;
+  color: var(--gm-ctx-ring) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-panel"] [role="img"] {
+  height: 7px !important;
+  background: var(--gm-ctx-track) !important;
+  box-shadow: inset 0 1px 2px rgba(24, 34, 82, 0.14) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-panel"] [role="img"] > div:first-child {
+  background: var(--gm-ctx-sys) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-panel"] [role="img"] > div:nth-child(2) {
+  background: var(--gm-ctx-conv) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-panel"] dl > span:nth-of-type(1) {
+  width: 9px !important;
+  height: 9px !important;
+  background: var(--gm-ctx-sys-dot) !important;
+  box-shadow: 0 0 0 2px var(--gm-ctx-sys-glow) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-panel"] dl > span:nth-of-type(2) {
+  width: 9px !important;
+  height: 9px !important;
+  background: var(--gm-ctx-conv-dot) !important;
+  box-shadow: 0 0 0 2px var(--gm-ctx-conv-glow) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-panel"] dl > span:nth-of-type(3) {
+  width: 9px !important;
+  height: 9px !important;
+  background: var(--gm-ctx-free-bg) !important;
+  border: 1.5px solid var(--gm-ctx-free-bd) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="context-usage-panel"] + div {
+  border-top-color: var(--gm-hair) !important;
+  background: var(--gm-card-soft) !important;
+  border-radius: 0 0 calc(var(--nux-radius-md, 12px) - 1px) calc(var(--nux-radius-md, 12px) - 1px) !important;
+  overflow: hidden !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="model-quota-panel"] .grid {
+  transition: background 120ms ease !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="model-quota-panel"] .grid:hover {
+  background: var(--gm-soft-hv) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="model-quota-panel"] svg[viewBox="0 0 32 32"] circle:first-child {
+  stroke: var(--gm-ctx-free-bd) !important;
+  stroke-opacity: 0.42 !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="quota-progress-circle"] {
+  stroke-linecap: round !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="quota-progress-circle"].stroke-green-500 {
+  stroke: var(--gm-quota-ok) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="quota-progress-circle"].stroke-yellow-500 {
+  stroke: var(--gm-quota-warn) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="quota-progress-circle"].stroke-red-500 {
+  stroke: var(--gm-quota-crit) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="agent-remote-session-search"] {
+  background: var(--gm-grp-hdr) !important;
+  border-bottom: 1px solid var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-card-deck-edge {
+  background: var(--gm-soft-hv) !important;
+  border-color: var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="ask-question-option"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="conversation-navigator-card"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="conversation-navigator-group-card-header"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-hover-row:not(.bg-secondary):hover {
+  background: var(--gm-soft-hv) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-hover-row.bg-secondary,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-hover-row[data-selected="true"],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-hover-row[aria-selected="true"] {
+  background: var(--gm-nav-on) !important;
+  border: 1px solid var(--gm-halo) !important;
+}
+/* 2.35.1 Unified Controls: Fields, Textareas, Select Triggers, Pills & Shortcut Keycaps */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-field,
+html:root[data-gm-host-theme][data-gm-host-theme] body textarea.agy-textarea {
+  background: var(--gm-comp) !important;
+  border-color: var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-field:focus-within,
+html:root[data-gm-host-theme][data-gm-host-theme] body input.agy-field:focus,
+html:root[data-gm-host-theme][data-gm-host-theme] body textarea.agy-textarea:focus {
+  border-color: var(--gm-halo) !important;
+  box-shadow: var(--gm-ring) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-select-trigger,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-pill {
+  background: var(--gm-card-soft) !important;
+  border-color: var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-select-trigger:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-pill:hover {
+  background: var(--gm-soft-hv) !important;
+  border-color: var(--gm-halo) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-shortcut-keycap {
+  background: var(--gm-grp-hdr) !important;
+  border: 1px solid var(--gm-hair) !important;
+}
+/* 2.35.0 Right-pane Aux Tabs & Toggle Groups */
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-aux-tab:hover {
+  background: var(--gm-soft-hv) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-aux-tab.bg-secondary,
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-aux-tab[aria-selected="true"],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-aux-tab[data-active="true"] {
+  background: var(--gm-nav-on) !important;
+  border: 1px solid var(--gm-halo) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-slot="toggle-group"] {
+  background: var(--gm-seg-track) !important;
+  border: 1px solid var(--gm-hair) !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-slot="toggle-group"] [data-pressed],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-slot="toggle-group"] [aria-pressed="true"],
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-slot="toggle-group"] [data-state="on"] {
+  background: var(--gm-pill) !important;
+  color: var(--gm-pill-fg) !important;
+  border: 1px solid var(--gm-halo) !important;
+}
+/* 2.35.0 Custom Window Controls (when enabled via --custom-window-controls / Insiders) */
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="custom-window-controls"] {
+  background: transparent !important;
+}
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="window-control-minimize"]:hover,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="window-control-maximize"]:hover {
+  background: var(--gm-soft-hv) !important;
+}
+:root[data-gm-host-theme] [data-gm-role="review-bar"] {
+  background: var(--gm-soft-hv) !important;
+  border: 1px solid var(--gm-hair) !important;
+}
+:root[data-gm-host-theme] [data-gm-role="code-card"]:not([data-markdown-root]),
+html:root[data-gm-host-theme][data-gm-host-theme] body .md-code-surface,
+html:root[data-gm-host-theme][data-gm-host-theme] body [data-testid="setup-script-output"],
+html:root[data-gm-host-theme][data-gm-host-theme] body .agy-md-table {
+  background: var(--gm-code) !important;
+  border: 1px solid var(--gm-hair) !important;
+}
+:root[data-gm-host-theme] pre[data-gm-role="code-card"] {
+  border-radius: 10px !important;
+}
+:root[data-gm-host-theme] [role="switch"][aria-checked="true"],
+:root[data-gm-host-theme] [role="switch"][data-state="checked"] {
+  background: var(--gm-bar) !important;
+  border-color: var(--gm-halo) !important;
+}
+:root[data-gm-host-theme] [role="tab"][aria-selected="true"] {
+  background: var(--gm-pill) !important;
+  color: var(--gm-pill-fg) !important;
+  border-color: var(--gm-halo) !important;
+}
+
+/* 9. Selection & aurora scrollbar */
+:root[data-gm-host-theme] ::selection {
+  background: var(--gm-sel-bg) !important;
+}
+:root[data-gm-host-theme] ::-webkit-scrollbar-thumb {
+  background: var(--gm-scroll) !important;
+  border-radius: 999px !important;
+}
