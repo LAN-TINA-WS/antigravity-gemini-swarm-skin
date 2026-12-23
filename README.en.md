@@ -29,6 +29,10 @@ Full-Window Prism Catgirl & Nebula Gradient Theme (V31 Zero-Jank) + 91-Sprite Ca
 
 ![Prism Dark Showcase](docs/showcase/prism-dark.jpg)
 
+### Swarm 91-Sprite Catgirl Gallery (Rainbow Queen + 12-Color Workers · 6 States)
+
+![Swarm Catgirl Sprites Gallery](docs/showcase/swarm-sprites-gallery.jpg)
+
 ### One-Click `#66CCFF` Light Blue Accent Configuration
 
 When applying the **Prism** theme, the script automatically configures both the CSS `--primary` layer and Antigravity's native Appearance seeds (`~/.gemini/config/config.json`) to `#66CCFF` with matching light/dark base colors — backing up your original settings for lossless restoration:

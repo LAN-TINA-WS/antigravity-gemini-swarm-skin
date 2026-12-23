@@ -29,6 +29,10 @@ Antigravity 全屏虹彩星猫渐变主题（V31 零卡顿极速版）与 Swarm 
 
 ![Prism Dark Showcase](docs/showcase/prism-dark.jpg)
 
+### Swarm 星猫娘 91 精灵全家福（彩虹女王 + 12 色工蜂 · 6 态动态）
+
+![Swarm Catgirl Sprites Gallery](docs/showcase/swarm-sprites-gallery.jpg)
+
 ### 一键自动配置的 `#66CCFF` 淡蓝强调色
 
 应用「虹彩星猫（Prism）」主题时，脚本会同时在 CSS 注入层与 `~/.gemini/config/config.json` 中一键配置推荐底色、前景色与 `#66CCFF` 淡蓝强调色（自动留存原配置备份，卸载时无损恢复）：
